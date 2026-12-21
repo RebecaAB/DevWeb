@@ -6,6 +6,7 @@
 </div>
 Projetos relativos ao estudo de desenvolvimento web
 
+## Todos os projetos criados: 
 ### Página mercado livre - HTML
 [https://rebecaab.github.io/devweb/mercado_livre.html](https://rebecaab.github.io/DevWeb/Mercado%20livre/mercado_livre.html)
 
@@ -15,7 +16,7 @@ Projetos relativos ao estudo de desenvolvimento web
 ### Página Discord - HTML (com CSS e JS)
 [https://rebecaab.github.io/devweb/discord/index.html](https://rebecaab.github.io/DevWeb/Discord/index.html)
 
-### Página Discord - HTML
+### Página de Descrição de Produtos- HTML
 [https://rebecaab.github.io/devweb/produto/detalhe-produto.html](https://rebecaab.github.io/DevWeb/Produto/detalhe-produto.html)
 
 
